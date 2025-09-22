@@ -14,9 +14,9 @@ import Textarea from "react-textarea-autosize";
 import Image from "next/image";
 
 const examples = [
-  "Example 1",
-  "Example 2",
-  "Example 3",
+  "Write me a poem.",
+  "Write a short story about a toilet paper roll in love with the sky.",
+  "How do I fix my computer?",
 ];
 
 export default function Chat() {
@@ -83,7 +83,7 @@ export default function Chat() {
               className="h-20 w-20"
             />
             <h1 className="text-lg font-semibold text-black">
-              Hi, I'm a fine tuned LLM.
+              Hi, I'm a fine tuned LLM. Call me Llomie.
             </h1>
             <p className="text-gray-500">
               I'm part of a series of computational experiments taught by{" "}
